@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend's Day ❤️</title>
+<style>
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ff9ecf,#ffe4ec);display:flex;justify-content:center;align-items:center;min-height:100vh}
+.card{max-width:420px;background:#fff;padding:20px;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.2);text-align:center}
+img{width:100%;height:420px;object-fit:cover;border-radius:12px}
+h1{color:#e91e63}
+#text{white-space:pre-line;line-height:1.5;text-align:left}
+.footer{margin-top:16px;font-weight:bold;color:#e91e63}
+</style>
+</head>
+<body>
+<audio autoplay loop controls><source src="music.mp3" type="audio/mpeg"></audio>
+<div class="card">
+<img id="slide" src="photo1.jpg">
+<h1>Happy Girlfriend's Day ❤️</h1>
+<div id="text"></div>
+<div class="footer">❤️ Forever Yours ❤️<br>Buguu ❤️ Bugii</div>
+</div>
+<script>
+const photos=["photo1.jpg","photo2.jpg","photo3.jpg"];
+let p=0;setInterval(()=>{p=(p+1)%photos.length;slide.src=photos[p]},3000);
+const msg=`Dear Bugii,
+
+I know I don't say it enough, so let me say it properly today: you are, hands down, the best part of my life.
+
+You turn the most ordinary days into something worth remembering—a random Tuesday feels a little more magical just because you're in it. Your laugh is my favorite sound, your hugs are my favorite place, and your heart is honestly the softest, kindest thing I know.
+
+Thank you for choosing me, again and again, even on the days I don't make it easy. I promise to keep choosing you right back—today, tomorrow, and every ordinary Tuesday after that.
+
+Happy Girlfriend's Day, my love. You're stuck with me forever now. ❤️`;
+let i=0;function t(){if(i<msg.length){text.textContent+=msg[i++];setTimeout(t,30)}}t();
+</script>
+</body></html>
